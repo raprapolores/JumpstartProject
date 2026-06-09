@@ -21,10 +21,20 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.ralpholores.Jumpstart"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-router"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ad82fa60-d7a0-44e7-bc17-444c0c4184a4"
+      }
     }
   }
 }
